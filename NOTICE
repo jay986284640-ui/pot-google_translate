@@ -1,0 +1,5 @@
+Based on Pot Desktop (https://github.com/pot-app/pot-desktop),
+revision 594d32ede96acd106b0256deaa8bb440ffcdff40.
+Original code and icon from the Pot Desktop contributors.
+Translation logic was adapted for the external plugin interface.
+Distributed under GNU GPL version 3. Google branding identifies the service.
